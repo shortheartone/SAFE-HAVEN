@@ -135,7 +135,7 @@ jobs:
           cargo tarpaulin --lib tests:: --out Xml --timeout 300 --exclude-files tests/proptest_helpers.rs
 
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v3
+        uses: codecov/codecov-action@v7
         with:
           files: ./services/cobertura.xml
           flags: property-tests
